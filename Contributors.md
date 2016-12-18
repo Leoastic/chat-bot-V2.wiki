@@ -1,4 +1,4 @@
 We would like to thank these contributors for their contributions to this project.
 
-Leoastic
+Leoastic\n
 Dragonhoard1
