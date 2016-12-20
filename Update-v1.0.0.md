@@ -1,0 +1,2 @@
+- First release of the chatbot  
+- When you type something, it will respond with information related to what you typed.
