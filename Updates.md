@@ -1,4 +1,4 @@
-[v1.0.0](sdfsds)  
-[v1.1.0](dsfsfs)  
-[v1.1.1](dfsfsfs)   
-[v1.2.0](fsfsafasfsdfs)   
+[v1.0.0](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.0.0)  
+[v1.1.0](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.1.0)  
+[v1.1.1](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.1.1)   
+[v1.2.0](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.2.0)   
