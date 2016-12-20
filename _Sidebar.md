@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/Leoastic/chat-bot-V2/wiki)
