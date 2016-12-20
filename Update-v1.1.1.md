@@ -1,0 +1,2 @@
+- Removed buildnumber.txt
+- Is no longer dependent on external .txt files to check for updates
