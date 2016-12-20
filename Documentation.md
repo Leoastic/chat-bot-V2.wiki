@@ -19,3 +19,30 @@ Install Chat Bot by going to [this link](https://github.com/LPS-CoderNerds/AIBot
 If you are having issues, please email:  
 Leoastic@gmail.com or edwardwang2003@gmail.com  
   
+###Conversation Words  
+This is a list of words that the bot will recognize in conversation:  
+* That's nice
+* I like that
+* I don't like that
+* Wow
+* Not bad
+* Goodbye
+* Bye
+* See you later
+* It was nice talking to you
+* See you next time
+* See you tomorrow
+* Hello
+* Greetings
+* Oh, hello there
+* Hi
+* What is your favorite song?
+* What is your favorite game?
+* What are you doing today?
+* How is the weather?
+* Darude-Sandstorm
+* Mario
+* CSGO
+* Good
+* Bad
+  
