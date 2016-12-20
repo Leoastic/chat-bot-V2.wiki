@@ -1,4 +1,5 @@
 * [Home](https://github.com/Leoastic/chat-bot-V2/wiki)
+* [Documentation](https://github.com/Leoastic/chat-bot-V2/wiki/Documentation)
 * [Updates](https://github.com/Leoastic/chat-bot-V2/wiki/Updates)  
      - [v1.0.0](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.0.0)
      - [v1.1.0](https://github.com/Leoastic/chat-bot-V2/wiki/Update-v1.1.0)
