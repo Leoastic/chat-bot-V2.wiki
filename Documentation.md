@@ -4,7 +4,7 @@
 Chat bot is a simple AI that opens up a GUI where you can talk with the bot and have conversations. It can also do searching for you and bring up information.  
   
 ###Features  
-- Will have conversation with you (Coming soon)    
+- Will have conversation with you    
 - Checks for updates automatically when you start the program  
 - Can bring info up about a topic.  
   
