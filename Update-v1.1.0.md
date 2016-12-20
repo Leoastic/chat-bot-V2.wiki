@@ -1,0 +1,2 @@
+- Now has updating capabilities.
+- Will check for updates on launch.
